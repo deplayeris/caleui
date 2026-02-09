@@ -5,7 +5,7 @@ Welcome to contribute to the caleUI project! To maintain code quality and projec
 ## 📁 Documentation Storage Locations
 
 - **External contribution documentation** (such as this file): Place in the source code root directory
-- **Internal development documentation**: Please write in the `docs/` folder
+- **Development documentation**: Please write library guide documentation in the `docs/` folder, internal documentation in `devdocs/`.
   - API documentation
   - Development guides
   - Technical design documents
