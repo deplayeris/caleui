@@ -1,0 +1,13 @@
+{
+  "itemGroup.caleui": "caleUI存在性验证\n当您看到前使用该标签页所有物品时,caleUI已成功安装",
+  "block.caleui.example_block": "caleUI存在性验证方块",
+  "item.caleui.example_item": "caleUI存在性验证食物",
+
+  "caleui.configuration.title": "caleUI的配置",
+  "caleui.configuration.section.caleui.common.toml": "caleUI的配置",
+  "caleui.configuration.section.caleui.common.toml.title": "caleUI的配置",
+  "caleui.configuration.items": "Item List",
+  "caleui.configuration.logDirtBlock": "Log Dirt Block",
+  "caleui.configuration.magicNumberIntroduction": "Magic Number Text",
+  "caleui.configuration.magicNumber": "Magic Number"
+}
